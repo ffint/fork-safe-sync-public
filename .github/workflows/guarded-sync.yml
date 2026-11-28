@@ -5,8 +5,6 @@ on:
       - .github/workflows/guarded-sync.yml
       - scripts/sync.py
       - tests/test_sync.py
-  schedule:
-    - cron: '37 19 * * *'
   workflow_dispatch:
 permissions:
   contents: read
